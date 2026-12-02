@@ -8,30 +8,44 @@ Los textos integrados en las texturas permanecen en inglés.
 ## Instalar
 
 <!-- loc:install -->
-Necesitas tu propia copia de la versión europea del juego (no sirve la estadounidense ni la japonesa), en un .3ds (o .cxi) descifrado.
+**Requisitos:**
+
+- Copia propia de la versión europea (`EUR`) del juego. No sirve la versión USA ni JPN.
+- Archivo `.3ds` o `.cxi` descifrado.
 
 **Windows:**
 
-1. Descarga **smt4a-esp-install.exe** de la [última versión](https://github.com/nox-traducciones/smt4-apocalypse/releases/latest). No hace falta Python.
-2. Ábrelo con doble clic, arrastra tu .3ds a la ventana y presiona Enter.
-3. Al lado de tu copia aparece otra, traducida: «NOMBRE (Español).3ds». Ábrela en Azahar o Citra. La original no se toca.
+1. Descarga `smt4a-esp-install.exe` de la [última versión](https://github.com/nox-traducciones/smt4-apocalypse/releases/latest).
+2. Ábrelo con doble clic, arrastra tu `.3ds` a la ventana y pulsa **Enter**.
+3. Abre la copia generada `NOMBRE (Español).3ds` en Azahar o Citra.
+
+- No hace falta Python y tu copia original no se modifica.
 
 <details>
 <summary>Linux o macOS</summary>
 
-1. Descarga el repositorio y, en su carpeta, ejecuta el instalador. Te pide la ruta de tu .3ds (puedes arrastrarlo a la terminal) y crea a su lado la copia traducida:
+1. Descarga el repositorio y abre una terminal en su carpeta.
+2. Ejecuta el instalador e indica (o arrastra) la ruta de tu `.3ds`:
 
 ```sh
 python3 install.py
 ```
+
+- Se crea una copia traducida `NOMBRE (Español).3ds` junto a la original.
 
 </details>
 
 <details>
 <summary>3DS con Luma3DS</summary>
 
-1. Instala la traducción como mod en la SD: `python3 install.py --rom TU_JUEGO.3ds --target sd --folder RAÍZ_DE_LA_SD`. La raíz de la SD es la letra de la unidad en Windows (`E:\`) o la carpeta donde se monta en Linux (`/media/TU_USUARIO/NOMBRE_SD`) o en macOS (`/Volumes/NOMBRE_SD`).
-2. En la configuración de Luma3DS (mantén SELECT al encenderla), activa **Enable game patching**.
+1. Descarga el repositorio y ejecuta el comando de abajo para instalar la traducción como mod en tu tarjeta SD.
+2. Enciende la consola manteniendo **SELECT** para abrir Luma3DS y activa **Enable game patching**.
+
+```sh
+python3 install.py --rom TU_JUEGO.3ds --target sd --folder RAÍZ_DE_LA_SD
+```
+
+- La raíz de la SD es la letra de unidad en Windows (`E:\`), `/media/TU_USUARIO/NOMBRE_SD` en Linux o `/Volumes/NOMBRE_SD` en macOS.
 
 </details>
 <!-- /loc:install -->
