@@ -1,17 +1,23 @@
-# Registro de cambios
+# Cambios
 
-## 1.1.1 (2026-11-16)
+Una entrada por versión, de la más nueva a la más vieja (REPO.md del kit, «Versiones»). Sin spoilers.
 
-- Revisión de las líneas delicadas del ejecutable: la habilidad *Mist Rush* pasa a «Acometida brumosa», con la palabra completa en lugar de la abreviatura «Acom. neblinosa».
+## 1.1.1 — 2026-11-16
 
-## 1.1.0 (2026-11-16)
+Revisión de las líneas delicadas del ejecutable.
+
+- La habilidad *Mist Rush* pasa a «Acometida brumosa», con la palabra completa en lugar de la abreviatura «Acom. neblinosa».
+
+## 1.1.0 — 2026-11-16
+
+Textos del ejecutable en español y copia traducida del juego.
 
 - Traducción de los textos del ejecutable (`code.bin`): 1016 textos cortos de interfaz (elementos, nombres de habilidades, lugares, menús), con el equipo completo y los nombres oficiales de SMT V.
 - El instalador crea una copia traducida del juego (`NOMBRE (Español).3ds`) junto a la original; el mod para la SD de una 3DS con Luma3DS sigue disponible.
 
 Quedan en inglés los textos que están dibujados en texturas.
 
-## 1.0.0 (2026-11-16)
+## 1.0.0 — 2026-11-16
 
 Primera versión completa.
 
@@ -19,7 +25,4 @@ Primera versión completa.
 - Letras españolas (á é í ó ú ü ñ, sus mayúsculas, ¿ ¡) en las cuatro fuentes del juego.
 - Instalador para Azahar, Citra y la SD de una 3DS con Luma3DS, con desinstalador. En Windows, un `.exe` que no necesita Python.
 
-Quedan en inglés:
-
-- Los textos del ejecutable (`code.bin`): unos mil textos cortos de interfaz.
-- Los textos que están dibujados en texturas.
+Quedan en inglés los textos del ejecutable (`code.bin`), unos mil textos cortos de interfaz, y los que están dibujados en texturas.

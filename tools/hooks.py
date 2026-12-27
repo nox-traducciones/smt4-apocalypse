@@ -5,6 +5,7 @@ El kit cuenta, mide y revisa igual que las herramientas de este repo, porque usa
   section(key), excluded(key, item)   las secciones y exclusiones de tools/progress.py
   encode(key, es)                     los bytes de las tablas y del ejecutable (T-4), con tools/tbb.py
   check(key, item, es)                la caja y el ancho en píxeles (T-3) y la fuente (T-5), con tools/check.py
+  accepted()                          los avisos que el usuario ya revisó y aprobó (DECISIONS.md)
 
 La traducción ya está en el formato del kit (translation/, {key, es}): no hacen falta
 read_translation ni write_translation.
@@ -43,3 +44,14 @@ def check(key, item, es):
         if w["check"] in OWN or (w["check"] == "caracteres" and w["detalle"].startswith("la fuente no tiene")):
             out.append((w["check"], w["regla"], w["detalle"]))
     return out
+
+
+# (chequeo, clave) aprobados en la revisión de PENDING (DECISIONS 2026-11-16)
+ACCEPTED = {
+    ("codigos", "battle/SkillHelpMess.mbm#296"),            # bloque 3a: corrige un error del inglés
+    ("falta_apertura", "map/all/ms_search_Table.tbb#0.102.0"),  # bloque 2: «Surprise! Camera», sin «¡»
+}
+
+
+def accepted():
+    return ACCEPTED
