@@ -3,8 +3,8 @@
 {"key": "battle/DevilMsg/dMsg_Boss42.mbm#2", "es": "{F871}{0100}MI SEÑOR, GUÍAME.{F801}{F802}{FFFF}"}
 {"key": "battle/DevilMsg/dMsg_Boss42.mbm#3", "es": "{F871}{0100}CAPACIDAD EXCEDIDA...{F801}SELECCIONA UNA HABILIDAD INNECESARIA.{F801}{F802}{FFFF}"}
 {"key": "battle/DevilMsg/dMsg_Boss42.mbm#4", "es": "{F871}{0100}SUGIERO CAMBIAR {F804}{0500}{F877}{0100}{F804}{0000}{F801}POR {F804}{0500}{F877}{0200}{F804}{0000}.{F801}{F802}{FFFF}"}
-{"key": "battle/DevilMsg/dMsg_Boss42.mbm#5", "es": "{F871}{0100}ENTIENDO... SEGUIRÉ{F801}TU DECISIÓN.{F801}{F802}{FFFF}"}
-{"key": "battle/DevilMsg/dMsg_Boss42.mbm#6", "es": "{F871}{0100}ENTIENDO... SEGUIRÉ{F801}TU DECISIÓN.{F801}{F802}{FFFF}"}
+{"key": "battle/DevilMsg/dMsg_Boss42.mbm#5", "es": "{F871}{0100}ENTIENDO... SEGUIRÉ TU DECISIÓN.{F801}{F802}{FFFF}"}
+{"key": "battle/DevilMsg/dMsg_Boss42.mbm#6", "es": "{F871}{0100}ENTIENDO... SEGUIRÉ TU DECISIÓN.{F801}{F802}{FFFF}"}
 {"key": "battle/DevilMsg/dMsg_Boss42.mbm#12", "es": "{F871}{0100}TRANSFERIRÉ ESTO: {F804}{0500}{F872}{0100}{F804}{0000}{F801}A TI. ES LA VOLUNTAD DEL SEÑOR.{F801}{F802}{FFFF}"}
 {"key": "battle/DevilMsg/dMsg_Boss42.mbm#13", "es": "{F871}{0100}{F804}{0500}{F872}{0100}{F804}{0000}...{F801}EL SEÑOR SIEMPRE TE OBSERVA...{F801}{F802}{FFFF}"}
 {"key": "battle/DevilMsg/dMsg_Boss42.mbm#14", "es": "{F871}{0100}{F804}{0500}{F872}{0100}{F804}{0000}... DARTE{F801}LO QUE ENCUENTRO ES LA VOLUNTAD DEL SEÑOR...{F801}{F802}{FFFF}"}

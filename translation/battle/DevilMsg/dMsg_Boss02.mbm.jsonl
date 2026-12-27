@@ -8,7 +8,7 @@
 {"key": "battle/DevilMsg/dMsg_Boss02.mbm#12", "es": "{F871}{0100}Te daré esto: {F804}{0500}{F872}{0100}{F804}{0000}.{F801}Úsalo bien, jejeje...{F801}{F802}{FFFF}"}
 {"key": "battle/DevilMsg/dMsg_Boss02.mbm#13", "es": "{F871}{0100}Esto es: {F804}{0500}{F872}{0100}{F804}{0000}.{F801}¿Y bien? ¿No te alegra?{F801}{F802}{FFFF}"}
 {"key": "battle/DevilMsg/dMsg_Boss02.mbm#14", "es": "{F871}{0100}{F804}{0500}{F872}{0100}{F804}{0000}...{F801}¿No te parece muy artístico?{F801}{F802}{FFFF}"}
-{"key": "battle/DevilMsg/dMsg_Boss02.mbm#15", "es": "{F871}{0100}¿No quieres ver... lo mío? Ven,{F801}te enseñaré lo que quieras...{F801}{F802}{FFFF}"}
+{"key": "battle/DevilMsg/dMsg_Boss02.mbm#15", "es": "{F871}{0100}¿No quieres ver... lo mío? Ven, te enseñaré lo que quieras...{F801}{F802}{FFFF}"}
 {"key": "battle/DevilMsg/dMsg_Boss02.mbm#16", "es": "{F871}{0100}¿No estuvo bien? Jejeje... Parece que será una obra de arte espléndida.{F801}{F802}{FFFF}"}
 {"key": "battle/DevilMsg/dMsg_Boss02.mbm#17", "es": "{F871}{0100}Soy {F804}{0500}{F875}{0100} {F873}{0100}{F804}{0000}.{F801}Espero con ansias crear arte para ti...{F801}{F802}{FFFF}"}
 {"key": "battle/DevilMsg/dMsg_Boss02.mbm#18", "es": "{F871}{0100}Dejar que la habilidad mute{F801}No dejar que cambie{F801}{F802}{FFFF}"}

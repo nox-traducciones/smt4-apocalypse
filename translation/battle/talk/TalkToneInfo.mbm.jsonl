@@ -6,7 +6,7 @@
 {"key": "battle/talk/TalkToneInfo.mbm#6", "es": "{F871}{0100}Tu hueste está llena.{F801}{F802}¡Raaar! Yo irme.{F801}{F802}{FFFF}"}
 {"key": "battle/talk/TalkToneInfo.mbm#7", "es": "{F871}{0100}Soy {F804}{0500}{F875}{0100} {F873}{0100}{F804}{0000}.{F801}¡Mucho gusto!{F801}{F802}{FFFF}"}
 {"key": "battle/talk/TalkToneInfo.mbm#8", "es": "{F871}{0100}¿Eh? ¿Tu nivel es menor que el mío?{F801}{F802}¡Qué porquería! Ahora yo estar triste...{F801}{F802}{FFFF}"}
-{"key": "battle/talk/TalkToneInfo.mbm#9", "es": "{F871}{0100}¡Guau! ¡Me veo en tu hueste! Uf,{F801}por un momento pensé que era un espejo.{F801}{F802}Vuelve cuando te hayas cansado de los espejos.{F801}{F802}{FFFF}"}
+{"key": "battle/talk/TalkToneInfo.mbm#9", "es": "{F871}{0100}¡Guau! ¡Me veo en tu hueste! Uf, por un momento pensé que era un espejo.{F801}{F802}Vuelve cuando te hayas cansado de los espejos.{F801}{F802}{FFFF}"}
 {"key": "battle/talk/TalkToneInfo.mbm#10", "es": "{F871}{0100}¡Eres el invocador que conocí ayer en mi sueño! ¿Puedo ir contigo yo también?{F801}{F802}{FFFF}"}
 {"key": "battle/talk/TalkToneInfo.mbm#11", "es": "{F871}{0100}Oh, pero tu hueste está llena. {F801}Adiós a esa idea.{F801}{F802}{FFFF}"}
 {"key": "battle/talk/TalkToneInfo.mbm#12", "es": "{F871}{0100}¡Puñito, puuuuuño! ¡Quiero recorrer el mundo contigo!{F801}{F802}{FFFF}"}
@@ -24,7 +24,7 @@
 {"key": "battle/talk/TalkToneInfo.mbm#25", "es": "{F871}{0100}Los objetos van y vienen. ¡Puñito, puuuuuño!{F801}{F802}{FFFF}"}
 {"key": "battle/talk/TalkToneInfo.mbm#26", "es": "{F871}{0100}Atrapé esto el otro día. {F801}Puedes quedártelo.{F801}{F802}{FFFF}"}
 {"key": "battle/talk/TalkToneInfo.mbm#27", "es": "{F871}{0100}¡Harahoro, harahoro!{F801}¡Lalalululooo!{F801}{F802}{FFFF}"}
-{"key": "battle/talk/TalkToneInfo.mbm#28", "es": "{F871}{0100}Te daré esta cosita{F801}que encontré en Júpiter.{F801}{F802}{FFFF}"}
+{"key": "battle/talk/TalkToneInfo.mbm#28", "es": "{F871}{0100}Te daré esta cosita que encontré en Júpiter.{F801}{F802}{FFFF}"}
 {"key": "battle/talk/TalkToneInfo.mbm#29", "es": "{F871}{0100}Jeje... ¿Qué tal si hago una compra inmediata?{F801}{F802}¿Qué tal {F878}{0100} de macca?{F801}{F802}{FFFF}"}
 {"key": "battle/talk/TalkToneInfo.mbm#30", "es": "{F871}{0100}Me vendría bien {F872}{0100} x{F878}{0100}.{F801}{F802}{FFFF}"}
 {"key": "battle/talk/TalkToneInfo.mbm#31", "es": "{F871}{0100}Me vendría bien {F878}{0100} de macca.{F801}{F802}{FFFF}"}
@@ -89,7 +89,7 @@
 {"key": "battle/talk/TalkToneInfo.mbm#117", "es": "{F871}{0100}¡Puñito, puuuuuño!{F801}{F802}{FFFF}"}
 {"key": "battle/talk/TalkToneInfo.mbm#118", "es": "〉 El demonio se fue con la cabeza dando vueltas...{F801}{F802}{FFFF}"}
 {"key": "battle/talk/TalkToneInfo.mbm#119", "es": "{F871}{0100}¡Bonjour!{F801}{F802}{FFFF}"}
-{"key": "battle/talk/TalkToneInfo.mbm#120", "es": "{F871}{0100}Si esa arma fuera una Pieris rapae, {F801}te apuesto a que podríamos iluminar la noche con las escamas de sus alas...{F801}{F802}{FFFF}"}
+{"key": "battle/talk/TalkToneInfo.mbm#120", "es": "{F871}{0100}Si esa arma fuera una Pieris rapae, te apuesto a que podríamos iluminar la noche con las escamas de sus alas...{F801}{F802}{FFFF}"}
 {"key": "battle/talk/TalkToneInfo.mbm#121", "es": "{F871}{0100}¿No somos un poco rufianes? Guarda esa cosa.{F801}{F802}{FFFF}"}
 {"key": "battle/talk/TalkToneInfo.mbm#123", "es": "〉 El demonio intenta irse...{F801}¿Qué harás?{F801}{F802}{FFFF}"}
 {"key": "battle/talk/TalkToneInfo.mbm#124", "es": "Detener al demonio{F801}Ignorar al demonio{F801}Alzar el arma{F801}{F802}{FFFF}"}
@@ -170,7 +170,7 @@
 {"key": "battle/talk/TalkToneInfo.mbm#251", "es": "{F871}{0100}{F813}{0A00}{0000}{0000}{0000}¡Ohhh! ¡Un humano perdido!{F801}{F802}{FFFF}"}
 {"key": "battle/talk/TalkToneInfo.mbm#252", "es": "“No estoy perdido.”{F801}“No me ataques.”{F801}{F802}{FFFF}"}
 {"key": "battle/talk/TalkToneInfo.mbm#253", "es": "{F871}{0100}Hmmm. ¿Sabes adónde vas? {F801}Nada mal. Para ser humano.{F801}{F802}Entonces eres fuerte, ¿no?{F801}{F802}{FFFF}"}
-{"key": "battle/talk/TalkToneInfo.mbm#254", "es": "{F871}{0100}Jeje... ¿Preguntarle a un demonio? ¿Haciéndote el difícil?{F801}{F802}Eso fue muy gracioso, así que {F801}NO te atacaré.{F801}{F802}{FFFF}"}
+{"key": "battle/talk/TalkToneInfo.mbm#254", "es": "{F871}{0100}Jeje... ¿Preguntarle a un demonio? ¿Haciéndote el difícil?{F801}{F802}Eso fue muy gracioso, así que NO te atacaré.{F801}{F802}{FFFF}"}
 {"key": "battle/talk/TalkToneInfo.mbm#256", "es": "{F871}{0100}{F813}{0A00}{0000}{0000}{0000}Aww, ¿los humanos tampoco saben?{F801}{F802}{FFFF}"}
 {"key": "battle/talk/TalkToneInfo.mbm#257", "es": "“No dije eso.”{F801}“Puede ser.”{F801}{F802}{FFFF}"}
 {"key": "battle/talk/TalkToneInfo.mbm#258", "es": "{F871}{0100}¡Tú tampoco dijiste nada! {F801}No deberías ser terco.{F801}{F802}{FFFF}"}
