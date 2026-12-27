@@ -86,7 +86,7 @@ La traducción está completa y la revisión de PENDING, terminada (2026-11-16).
 - [ ] Una línea con «¿Ñandú? ¡Sí!» en el emulador, con `install.py --test`: mensajes de crear datos, guardar y cargar (`tests/font.jsonl`) y menú de título, que es de una tabla (`tests/tables.jsonl`). Falta verlo en el juego.
 - [ ] Pseudolocalización: todo el texto un 35% más largo, con á é í ó ú ü ñ, sus mayúsculas, ¿ ¡ y un ID corto por línea. Jugar una hora (menús, combate, negociación, compendio) y anotar los glifos que faltan en cada fuente, los cortes, los cuelgues y el texto que no cambió (está en el ejecutable o en una textura).
 - [ ] Límites: ancho de cada caja en píxeles, renglones por caja, ancho de la etiqueta con el nombre de quien habla (`{F812}`) y bytes de los campos fijos. Los saltos de línea los pone el texto (`{F801}`), así que los renglones se parten aquí.
-- [ ] Set de oro: líneas con su traducción buena y sus trampas, para probar cada cambio de prompt.
+- [x] Set de oro: líneas con su traducción buena y sus trampas, para probar cada cambio de prompt: 14 casos, aprobado y pasado (oro-002, 2026-12-27).
 
 ### Fase 8. Entrega
 
