@@ -28,7 +28,7 @@ La traducción es la fase 6 del [plan](../PLAN.md) y se hace por secciones, en e
 
 ## Formato
 
-Un JSONL por archivo del juego, con su misma ruta y `.jsonl` al final: la traducción de `saveLoadUI/saveloadUI.mbm` va en `translation/saveLoadUI/saveloadUI.mbm.jsonl`, y la de `title/TitleTable.tbb`, en `translation/title/TitleTable.tbb.jsonl`. Una línea por texto. Estos archivos los escriben `tools/batch.py` y `tools/review.py`, no se editan a mano.
+Un JSONL por archivo del juego, con su misma ruta y `.jsonl` al final: la traducción de `saveLoadUI/saveloadUI.mbm` va en `translation/saveLoadUI/saveloadUI.mbm.jsonl`, y la de `title/TitleTable.tbb`, en `translation/title/TitleTable.tbb.jsonl`. Una línea por texto. Estos archivos los escribe el kit (`loc.py save` y `loc.py edits`), no se editan a mano.
 
 **Mensajes** (`.mbm`):
 

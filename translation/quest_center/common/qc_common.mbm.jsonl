@@ -1,7 +1,7 @@
 {"key": "quest_center/common/qc_common.mbm#0", "es": "Curar{F801}Hablar{F801}Entregar{F801}{FFFF}"}
 {"key": "quest_center/common/qc_common.mbm#2", "es": "〉 {F843}{0000} mira el tablero de anuncios. Muestra la clasificación actual...{F801}{FFFF}"}
 {"key": "quest_center/common/qc_common.mbm#3", "es": "{F812}Burroughs{0000}{F87A}{0200}Encontré algunas misiones nuevas. Voy a registrarlas en la lista.{F801}{FFFF}"}
-{"key": "quest_center/common/qc_common.mbm#4", "es": "〉 Se agregaron misiones al{F801}Guantelete.{F801}{FFFF}"}
+{"key": "quest_center/common/qc_common.mbm#4", "es": "〉 Se agregaron misiones al Guantelete.{F801}{FFFF}"}
 {"key": "quest_center/common/qc_common.mbm#5", "es": "{F812}Burroughs{0000}{F87A}{0200}Lo revisé, pero... parece que no hay misiones nuevas.{F801}{FFFF}"}
 {"key": "quest_center/common/qc_common.mbm#6", "es": "{F812}Bartender{0000}{F87A}{0200}¿Cansado, eh? Entonces esto te dará un buen empujón.{F801}{F802}{F81B}{4630}{3031}{3031}{3000}{0000}{0000}Es nuestra bebida especial y original...{F801}Serán {F878}{0100} macca. ¿Qué te parece?{F801}{FFFF}"}
 {"key": "quest_center/common/qc_common.mbm#7", "es": "Aceptar con entusiasmo{F801}Declinar con cortesía{F801}{FFFF}"}
@@ -21,7 +21,7 @@
 {"key": "quest_center/common/qc_common.mbm#23", "es": "〉 {F843}{0000} alza la vista hacia el tablero de anuncios.{F801}{F802}〉 A lo largo de la columna de la clasificación hay algo escrito en letras enormes: “¡Kenji es Número Uno!”{F801}{FFFF}"}
 {"key": "quest_center/common/qc_common.mbm#24", "es": "〉 {F843}{0000} alza la vista hacia el tablero de anuncios.{F801}{F802}〉 Alguien tachó con pintura el marcador de la clasificación.{F801}{FFFF}"}
 {"key": "quest_center/common/qc_common.mbm#25", "es": "〉 {F843}{0000} alza la vista hacia el tablero de anuncios.{F801}{F802}〉 El marcador de la clasificación está en blanco...{F801}Parece que nadie lleva el registro.{F801}{FFFF}"}
-{"key": "quest_center/common/qc_common.mbm#26", "es": "{F812}Bartender{0000}{F87A}{0200}Vamos a mostrar los resultados del{F801}Torneo de Campeones por un tiempo.{F801}{F802}¡Ve y presume si quieres! Debes de estar muy orgulloso.{F801}{FFFF}"}
+{"key": "quest_center/common/qc_common.mbm#26", "es": "{F812}Bartender{0000}{F87A}{0200}Vamos a mostrar los resultados del Torneo de Campeones por un tiempo.{F801}{F802}¡Ve y presume si quieres! Debes de estar muy orgulloso.{F801}{FFFF}"}
 {"key": "quest_center/common/qc_common.mbm#27", "es": "{F812}Bartender{0000}{F87A}{0200}Solo uno más. Un cazador más que superar y lo tienes. Ahora sí se está poniendo interesante...{F801}{FFFF}"}
 {"key": "quest_center/common/qc_common.mbm#28", "es": "{F812}Bartender{0000}{F87A}{0200}¿Tercer lugar, eh...? Bueno, si llegaste tan lejos, bien puedes apuntar al primer puesto.{F801}{FFFF}"}
 {"key": "quest_center/common/qc_common.mbm#29", "es": "{F812}Bartender{0000}{F87A}{0200}¿Llegaste a los cinco primeros, eh?{F801}Seguro que puedes hacerlo aún mejor.{F801}{FFFF}"}
@@ -42,7 +42,7 @@
 {"key": "quest_center/common/qc_common.mbm#51", "es": "{F813}{0000}{0000}{702E}{0600}{F812}Bartender{0000}{F87A}{0200}Y bien, ¿qué necesitas?{F801}{FFFF}"}
 {"key": "quest_center/common/qc_common.mbm#52", "es": "{F812}Bartender{0000}{F87A}{0200}Ojalá esto sea un buen cambio de ritmo.{F801}Sigue con el buen trabajo.{F801}{FFFF}"}
 {"key": "quest_center/common/qc_common.mbm#53", "es": "{F812}Bartender{0000}{F87A}{0200}Mucha gente codicia eso, ¿sabes?{F801}Ojalá te compense.{F801}{FFFF}"}
-{"key": "quest_center/common/qc_common.mbm#54", "es": "{F812}Bartender{0000}{F87A}{0200}Normalmente nos encargamos de esto aquí, en la{F801}Asociación, pero...{F801}{F802}La verdad es que tenemos más paquetes de los que podemos manejar y nadie que los entregue.{F801}{F802}Si te sobra algo de tiempo, ¿por qué no vas en persona? Quizá encuentres algo útil.{F801}{FFFF}"}
+{"key": "quest_center/common/qc_common.mbm#54", "es": "{F812}Bartender{0000}{F87A}{0200}Normalmente nos encargamos de esto aquí, en la Asociación, pero...{F801}{F802}La verdad es que tenemos más paquetes de los que podemos manejar y nadie que los entregue.{F801}{F802}Si te sobra algo de tiempo, ¿por qué no vas en persona? Quizá encuentres algo útil.{F801}{FFFF}"}
 {"key": "quest_center/common/qc_common.mbm#55", "es": "{F812}Bartender{0000}{F87A}{0200}No lo gastes todo de una vez, ¿de acuerdo?{F801}{FFFF}"}
 {"key": "quest_center/common/qc_common.mbm#56", "es": "{F812}Bartender{0000}{F87A}{0200}Parece que hay algún problema.{F801}{FFFF}"}
 {"key": "quest_center/common/qc_common.mbm#57", "es": "{F812}Bartender{0000}{F87A}{0200}{F81B}{4630}{3031}{3030}{3700}{0000}{0000}Ah, oye--¿te llegó un mensaje de la sede de Kinshicho?{F801}{F802}Parece que tienen algo para ti.{F801}No dejes de pasar.{F801}{FFFF}"}

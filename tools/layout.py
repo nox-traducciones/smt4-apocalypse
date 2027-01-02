@@ -26,6 +26,15 @@ SPEAKER = re.compile(r"\{F812\}.*?\{0000\}")    # nombre de quien habla: va en s
 PORTRAIT = re.compile(r"\{F87A\}(?:\{[0-9A-F]{4}\}|.)")
 BR, PAGE, END = "{F801}", "{F802}", "{FFFF}"
 SENTENCE_END = tuple(".!?:”’)…")
+# Un renglón que termina así no terminó la frase, aunque el siguiente empiece en mayúscula (*I*, un nombre propio).
+UNFINISHED = re.compile(
+    r"(?:,|\b(?:the|an?|of|to|from|in|for|with|your|my|this|and|as|be|will|shall|being|seems|becoming|amount|official|legit|but|by|on|now|unwaveringly|thingie))$",
+    re.I)
+# Nombres y expresiones que el inglés parte entre dos renglones cortos.
+SPLIT_NAMES = {("Native", "American"), ("Warlord", "Bracelet"), ("God’s", "Plan"), ("Hunter", "Association"),
+               ("Yamato", "Perpetual"), ("ancient", "Japanese"), ("Recommended", "Fusions"),
+               ("National", "Defense"), ("two", "Shogun"), ("Red", "Armillary"), ("thought", "I"), ("trust", "Toki"),
+               ("no", "Tomoo")}
 MEASURE_FONT = "font/TsukuMin_14_14.bcfnt"      # la misma fuente para medir el inglés y el español
 
 
@@ -90,6 +99,20 @@ def limits(meter, messages):
     return width, rows
 
 
+def unfinished(text, nxt):
+    """¿El renglón corta la frase a la mitad? No, si hay algo que el juego inserta (un nombre, una
+    cantidad): su ancho no se conoce al instalar, y por eso el inglés le deja su propio renglón."""
+    body = re.sub(r"\{F804\}\{[0-9A-F]{4}\}", "", PORTRAIT.sub("", SPEAKER.sub("", text)))
+    body = re.sub(r"^(?:\{[0-9A-F]{4}\})+", "", body).rstrip()
+    nxt = re.sub(r"\{F804\}\{[0-9A-F]{4}\}", "", nxt).strip()
+    if TOKEN.search(body) or TOKEN.search(nxt.replace(END, "")):
+        return False
+    words, following = body.split(), nxt.split()
+    if not words or not following:
+        return False
+    return bool(UNFINISHED.search(body)) or (words[-1], following[0].rstrip(".,!?")) in SPLIT_NAMES
+
+
 def reading_form(msg, meter, max_width):
     """El mensaje con los saltos sueltos cambiados por un espacio."""
     lines = lines_of(msg)
@@ -105,6 +128,7 @@ def reading_form(msg, meter, max_width):
             prose and visible_next.strip() and not nxt.startswith(PAGE) and not visible_next.startswith("〉")
             and TOKEN.sub("", text).strip()
             and (visible_next[:1].islower()
+                 or unfinished(text, nxt)
                  or (not TOKEN.sub("", text).rstrip().endswith(SENTENCE_END)
                      and meter.width(text) >= 0.75 * max_width))
         )
